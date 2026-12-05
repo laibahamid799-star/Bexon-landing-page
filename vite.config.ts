@@ -8,7 +8,7 @@ export default defineConfig(() => {
   const rootDir = import.meta.dirname;
 
   return {
-    base: '/',
+    base: '/Bexon-landing-page/',
     plugins: [
       react(),
       tailwindcss(),
